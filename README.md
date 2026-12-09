@@ -41,6 +41,3 @@ Juego-del-ahorcado/
     ├── AhorcadovFinal.py
     ├── Diagrama-Flujo-JuegovFinal.png
     └── Diagrama_Arquitectura.png
-
-> Aplicación interactiva de consola desarrollada en **Python** con arquitectura modular. Permite jugar partidas del Ahorcado eligiendo una palabra del `1` al `8` con su pista, validar entradas, sumar `+10` puntos por aparición, avanzar entre `6` estados/intentos en la horca, salir escribiendo `"salir"` y consultar el historial y las estadísticas de la sesión.
-
