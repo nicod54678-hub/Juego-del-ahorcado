@@ -1,11 +1,10 @@
 # Juego-Versión-Final— Entrega Final (Semana 8)
 
 Aplicación de consola desarrollada en **Python** con arquitectura modular. Permite jugar partidas del Ahorcado seleccionando una palabra del 1 al 8 con su pista, validar entradas, acumular puntos, registrar el historial de rondas y consultar estadísticas de la sesión.
-## 🛠️ 
-
 ```bash
 git clone [https://github.com/nicod54678-hub/Juego-del-ahorcado.git](https://github.com/nicod54678-hub/Juego-del-ahorcado.git)
 ---
+## 🛠️ 
 
 ## Estructura del Repositorio
 
