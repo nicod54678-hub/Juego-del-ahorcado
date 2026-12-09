@@ -5,7 +5,7 @@
 ![Modo](https://img.shields.io/badge/Interfaz-Consola%20CLI-0A66C2?style=for-the-badge)
 # Juego del Ahorcado — Entrega Final
 
-**Integrantes:** `[Tu nombre / Integrantes]`  
+**Integrantes:** `[Sebastian Mauricio Martinez Chicaiza]`  
 **Fecha:** `9 de diciembre de 2026`
 
 ## Objetivo del sistema
