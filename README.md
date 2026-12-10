@@ -1,4 +1,4 @@
-# 🎯 Juego del Ahorcado — Entrega Final (Semana 8)
+# 🎯 Juego del Ahorcado — Entrega Final
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Estado](https://img.shields.io/badge/Estado-Versi%C3%B3n%20Final-2ea44f?style=for-the-badge)
