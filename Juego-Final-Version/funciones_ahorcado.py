@@ -110,7 +110,7 @@ def jugar_partida():
             continue
 
         if entrada in letras_usadas:
-            print("Ya habias adivinado esa letra.")
+            print("Ya habias ingresado esa letra.")
             continue
 
         letras_usadas.append(entrada)
