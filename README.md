@@ -29,7 +29,7 @@ Desarrollar un juego interactivo del Ahorcado en **Python** por consola aplicand
 | **`Betav2`** | **Refinamiento y control** | Mayor estabilidad en el flujo de partida y validaciones previas a la entrega final. |
 | **`Versión Final`** | **Modularización y cierre** | Separación entre `AhorcadovFinal.py` y `funciones_ahorcado.py`, banco de `8` palabras con pistas, `6` intentos, `+10` puntos por acierto, opción `"salir"`, historial, estadísticas y diagramas de flujo y arquitectura. |
 
-##  📁 Estructura del Repositorio
+## 📁 Estructura del Repositorio
 
 ```text
 Juego-del-ahorcado/
@@ -40,5 +40,6 @@ Juego-del-ahorcado/
     ├── funciones_ahorcado.py
     ├── AhorcadovFinal.py
     ├── Diagrama-Flujo-JuegovFinal.png
-    └── Diagrama_Arquitectura.png
+    ├── Diagrama_Arquitectura.png
+    └── Diagrama_Casos_de_Uso.png
 
